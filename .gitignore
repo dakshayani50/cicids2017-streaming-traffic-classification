@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Large datasets
+Datasciences/data_cleaned/*.csv
+Datasciences/data_prepared/chronological.csv
+
+# Temporary files
+*.backup
+.ipynb_checkpoints/

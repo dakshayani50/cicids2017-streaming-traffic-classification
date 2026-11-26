@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+river>=0.21
+psutil>=5.9
+scikit-learn>=1.3

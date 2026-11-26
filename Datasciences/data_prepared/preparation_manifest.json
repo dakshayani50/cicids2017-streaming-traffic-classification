@@ -1,0 +1,20 @@
+{
+  "input_files": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "rows_written": 2830743,
+  "invalid_timestamps_dropped": 0,
+  "timestamp_column": "Timestamp",
+  "label_column": "Label",
+  "timestamp_rule": "dayfirst=True; hours 1..5 shifted +12h",
+  "output": "data_prepared/chronological.csv",
+  "chunk_rows": 50000,
+  "note": "Original cleaned CSV files were not modified."
+}
